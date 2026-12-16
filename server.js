@@ -42,11 +42,11 @@ async function getPlaceDetails() {
     formattedAddress: "26 Mullumbimbi Street, Brunswick Heads NSW 2483",
     openNow: null,
     weekdayDescriptions: [
-      "Monday: 11:30 am–7:00 pm", "Tuesday: 11:30 am–7:00 pm", "Wednesday: 11:30 am–7:00 pm",
-      "Thursday: 11:30 am–7:00 pm", "Friday: 11:30 am–7:00 pm", "Saturday: 11:30 am–7:00 pm", "Sunday: 11:30 am–7:00 pm"
+      "Monday: 11:00 am–8:00 pm", "Tuesday: 11:00 am–8:00 pm", "Wednesday: 11:00 am–8:00 pm",
+      "Thursday: 11:00 am–8:00 pm", "Friday: 11:00 am–8:00 pm", "Saturday: 11:00 am–8:00 pm", "Sunday: 11:00 am–8:00 pm"
     ],
     rating: null, userRatingCount: null,
-    googleMapsUri: "https://www.google.com/maps/place/Brunswick+Heads+Fish+and+Chippery/@-28.5396668,153.5514526,20z"
+    googleMapsUri: "https://www.google.com/maps/search/?api=1&query=Brunswick%20Heads%20Fish%20%26%20Chippery&query_place_id=ChIJPx6vrhGLkGsR2iuTRuUz9Ds"
   };
   if (!GOOGLE_PLACES_API_KEY || !GOOGLE_PLACE_ID) return fallback;
   if (placeCache.value && Date.now() < placeCache.expiresAt) return placeCache.value;
